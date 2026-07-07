@@ -1,0 +1,49 @@
+modLoader = "javafml"
+loaderVersion = "[47,)"
+#issueTrackerURL = ""
+license = "Insert License Here"
+
+[[mods]]
+modId = "wl_tetra_compat"
+version = "${version}"
+displayName = "Weapon Leveling x Tetra Compat"
+authors = "GekidoLukas"
+description = '''
+This Mod adds Compatibility between Tetra and Lukas' Weapon Leveling
+'''
+logoFile = "banner.png"
+
+[[dependencies.wl_tetra_compat]]
+modId = "forge"
+mandatory = true
+versionRange = "[47,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.wl_tetra_compat]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.wl_tetra_compat]]
+modId = "architectury"
+mandatory = true
+versionRange = "[9.2.14,)"
+ordering = "AFTER"
+side = "BOTH"
+[[dependencies.wl_tetra_compat]]
+modId = "weaponleveling"
+mandatory = true
+versionRange = "[3.1.0,)"
+ordering = "AFTER"
+side = "BOTH"
+[[dependencies.wl_tetra_compat]]
+modId = "tetra"
+mandatory = true
+versionRange = "[6.1.0,)"
+ordering = "AFTER"
+side = "BOTH"
+[modproperties.wl_tetra_compat]
+catalogueImageIcon = "icon.png"
